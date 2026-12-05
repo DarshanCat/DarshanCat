@@ -13,6 +13,11 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=DarshanCat&color=00f5d4&style=for-the-badge&label=PROFILE+VIEWS)
 ![GitHub Followers](https://img.shields.io/github/followers/DarshanCat?color=0f3d3e&labelColor=0d1117&style=for-the-badge&logo=github)
 
+<br/><br/>
+
+<!-- 3D Animated AI Bots & Neural Matrix -->
+<img src="./assets/ai-bots-3d.svg" width="100%" alt="3D AI Bots & Neural Matrix" />
+
 </div>
 
 ---
