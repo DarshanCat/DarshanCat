@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="100%" height="210" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c12"/>
+      <stop offset="55%" stop-color="#0d1520"/>
+      <stop offset="100%" stop-color="#091318"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#0f3d3e" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#7b61ff" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#0f3d3e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00f5d4" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#00bbf9" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#7b61ff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#7b61ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="cyberGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#00f5d4" stroke-opacity="0.05" stroke-width="0.8"/>
+    </pattern>
+
+    <filter id="glowText" x="-15%" y="-20%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="210" rx="14"/>
+    </clipPath>
+
+    <style>
+      .wave-slow {
+        animation: drift1 9s ease-in-out infinite alternate;
+      }
+      .wave-fast {
+        animation: drift2 6s ease-in-out infinite alternate;
+      }
+      .pulse-dot {
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+      @keyframes drift1 {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-28px); }
+      }
+      @keyframes drift2 {
+        0% { transform: translateX(-18px); }
+        100% { transform: translateX(18px); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Dark Canvas -->
+    <rect width="900" height="210" fill="url(#bgGrad)"/>
+    <rect width="900" height="210" fill="url(#cyberGrid)"/>
+
+    <!-- Ambient Glows -->
+    <circle cx="170" cy="40" r="140" fill="#00f5d4" fill-opacity="0.05"/>
+    <circle cx="740" cy="170" r="160" fill="#7b61ff" fill-opacity="0.06"/>
+
+    <!-- Layered Cyber Waves -->
+    <path class="wave-slow" d="M-40,152 C140,115 290,192 480,148 C670,104 790,175 960,136 L960,220 L-40,220 Z" fill="url(#waveGrad2)"/>
+    <path class="wave-fast" d="M-40,168 C160,195 330,132 520,164 C710,196 810,142 960,168 L960,220 L-40,220 Z" fill="url(#waveGrad1)"/>
+
+    <!-- Subtle Top Frame Accent -->
+    <rect x="0" y="0" width="900" height="2" fill="url(#accentLine)"/>
+
+    <!-- Corner HUD Brackets -->
+    <path d="M22,34 L22,18 L46,18" stroke="#00f5d4" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M878,34 L878,18 L854,18" stroke="#00f5d4" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M22,176 L22,192 L46,192" stroke="#7b61ff" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M878,176 L878,192 L854,192" stroke="#7b61ff" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Top Status Pill -->
+    <rect x="332" y="20" width="236" height="22" rx="11" fill="#0d1b24" stroke="#00f5d4" stroke-opacity="0.32" stroke-width="1"/>
+    <circle class="pulse-dot" cx="348" cy="31" r="3.5" fill="#00f5d4"/>
+    <text x="456" y="34.5" text-anchor="middle" fill="#8b949e" font-family="Fira Code, Consolas, monospace" font-size="10.5" letter-spacing="1.2">SYSTEMS ONLINE · 2026</text>
+
+    <!-- Main Name -->
+    <text x="450" y="96" text-anchor="middle" fill="#ffffff" filter="url(#glowText)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="1">Darshan BG</text>
+
+    <!-- Subtitle -->
+    <text x="450" y="128" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500" letter-spacing="0.4">AI Systems Engineer  ·  Full-Stack &amp; Industrial Cloud Architect</text>
+
+    <!-- Divider -->
+    <rect x="260" y="144" width="380" height="1.5" fill="url(#accentLine)"/>
+
+    <!-- Centered Cyber Tagline -->
+    <text x="450" y="172" text-anchor="middle" fill="#00f5d4" font-family="Fira Code, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.4">Just lost in matrices :)  •  Applied AI  •  Industrial GCP  •  Quant Systems</text>
+
+    <!-- Border -->
+    <rect x="0.75" y="0.75" width="898.5" height="208.5" rx="13.5" stroke="#1b3236" stroke-width="1.5"/>
+  </g>
+</svg>

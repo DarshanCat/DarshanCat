@@ -1,20 +1,12 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3d3e,100:00f5d4&height=210&section=header&text=Darshan%20BG&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Systems%20Engineer%20%7C%20Full-Stack%20%26%20Industrial%20Cloud%20Architect&descAlignY=58&descSize=18" width="100%" alt="Darshan BG Header" />
+<img src="./assets/header-wave.svg" width="100%" alt="Darshan BG Header" />
 
-<!-- Animated Typing SVG -->
-<a href="https://github.com/DarshanCat">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=false&width=760&lines=Just+lost+in+matrices+%3A);2026%3A+1%2C070%2B+Contributions+%E2%80%A2+8+Production+Systems;Applied+AI+%E2%80%A2+Industrial+Platforms+%E2%80%A2+Quant+Systems;Python+%E2%80%A2+TypeScript+%E2%80%A2+Next.js+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL+%E2%80%A2+GCP" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=DarshanCat&color=00f5d4&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub Followers](https://img.shields.io/github/followers/DarshanCat?color=0f3d3e&labelColor=0d1117&style=for-the-badge&logo=github)
-![2026 Contributions](https://img.shields.io/badge/2026_Contributions-1%2C070%2B-00f5d4?style=for-the-badge&labelColor=0d1117)
-
-<br/><br/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=DarshanCat&color=00f5d4&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/DarshanCat?color=0f3d3e&labelColor=0d1117&style=for-the-badge&logo=github" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/2026_Contributions-1%2C070%2B-00f5d4?style=for-the-badge&labelColor=0d1117" alt="2026 Contributions" />
+</p>
 
 <!-- 3D Animated AI Bots & Neural Matrix -->
 <img src="./assets/ai-bots-3d.svg" width="100%" alt="3D AI Bots & Neural Matrix" />
@@ -38,12 +30,12 @@ I design and ship **AI-driven software** and **end-to-end production platforms**
 
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| [**Jarvis**](https://github.com/DarshanCat/Jarvis) | AI Voice Agent | `Python` `TypeScript` | Local-first Windows voice assistant with guarded computer control & 1,650+ automated tests |
-| [**DMS**](https://github.com/DarshanCat/DMS) | Industrial Ops | `Python` `Next.js` | Full 5-phase Tool & Die Management system with QR tracking, WO readiness & reconciliation |
-| [**SignBridge**](https://github.com/DarshanCat/-SignBridge) | AI Accessibility | `Python` `3D` | Bidirectional Indian Sign Language (ISL) ↔ English translation prototype |
-| [**Cloud Cost Knowledge Graph**](https://github.com/DarshanCat/cloud-cost-knowledge-graph) | AI / Hybrid RAG | `Python` `Neo4j` | Hybrid RAG v2 over an ontology-driven cloud cost knowledge graph with Streamlit UI |
+| [**Jarvis**](https://github.com/DarshanCat/Jarvis) | AI Voice Agent | `Python`&nbsp;`TS` | Local-first Windows voice assistant with guarded computer control & 1,650+ automated tests |
+| [**DMS**](https://github.com/DarshanCat/DMS) | Industrial Ops | `Python`&nbsp;`Next.js` | Full 5-phase Tool & Die Management system with QR tracking, WO readiness & reconciliation |
+| [**SignBridge**](https://github.com/DarshanCat/-SignBridge) | AI Accessibility | `Python`&nbsp;`3D` | Bidirectional Indian Sign Language (ISL) ↔ English translation prototype |
+| [**Cloud Cost Knowledge Graph**](https://github.com/DarshanCat/cloud-cost-knowledge-graph) | Hybrid RAG | `Python`&nbsp;`Neo4j` | Hybrid RAG v2 over an ontology-driven cloud cost knowledge graph with Streamlit UI |
 | [**CastIQ**](https://github.com/DarshanCat/CastIQ-An-Intelligent-AI-Platform-for-Casting-Quality-Defect-Detection-and-Demand-Forecasting) | Industrial AI | `Python` | AI platform for casting quality defect detection & demand forecasting |
-| [**Welth**](https://github.com/DarshanCat/Welth) | AI FinTech | `Next.js` `React` | Full-stack AI finance platform with transaction analysis & smart insights |
+| [**Welth**](https://github.com/DarshanCat/Welth) | AI FinTech | `Next.js`&nbsp;`React` | Full-stack AI finance platform with transaction analysis & smart insights |
 
 ---
 
@@ -53,37 +45,33 @@ I design and ship **AI-driven software** and **end-to-end production platforms**
 
 | System | Scope | Stack |
 | :--- | :--- | :--- |
-| **VSPL-OMS & DC-Software** | End-to-end Order Management, shop-floor routing, MRB quality gates, Packing/BSR, dispatch & vendor DC tracking | `Next.js` `FastAPI` `PostgreSQL` |
-| **AI-TMS & IGMS** | AI Tool Management (Procure-to-Pay) and Instrument & Gauge Calibration lifecycle tracking | `Next.js` `FastAPI` `PostgreSQL` |
-| **Material Cost AI (MMS)** | Foundry material costing, yield intelligence, and automated finance alerts | `Python` `PostgreSQL` `GCS` |
-| **MES, OEE & Asset Monitoring** | Manufacturing execution, real-time machine OEE analytics, energy/cost monitoring & workforce directory | `TypeScript` `Python` `PostgreSQL` |
+| **VSPL-OMS & DC-Software** | Order Management, shop-floor routing, MRB quality gates, Packing/BSR & vendor DC tracking | `Next.js`&nbsp;`FastAPI`&nbsp;`PostgreSQL` |
+| **AI-TMS & IGMS** | AI Tool Management (Procure-to-Pay) and Instrument & Gauge Calibration lifecycle tracking | `Next.js`&nbsp;`FastAPI`&nbsp;`PostgreSQL` |
+| **Material Cost AI (MMS)** | Foundry material costing, yield intelligence & automated finance alerts | `Python`&nbsp;`PostgreSQL`&nbsp;`GCS` |
+| **MES, OEE & Asset Monitoring** | Manufacturing execution, machine OEE analytics, energy monitoring & workforce directory | `TS`&nbsp;`Python`&nbsp;`PostgreSQL` |
 | **Trading Module** | Modular quantitative research, feature store & algorithmic execution engine | `Python` |
 
 ---
 
 ### Tech Stack
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00f5d4)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00f5d4)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00f5d4)
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=ffffff)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00f5d4)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=00f5d4)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=00f5d4)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=00f5d4)
-
-<br/>
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00f5d4)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-0d1117?style=for-the-badge&logo=googlecloud&logoColor=00f5d4)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=00f5d4)
-![Neo4j](https://img.shields.io/badge/Neo4j-0d1117?style=for-the-badge&logo=neo4j&logoColor=00f5d4)
-![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=ffffff)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00f5d4)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00f5d4" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00f5d4" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00f5d4" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=ffffff" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00f5d4" alt="React" />
+  <img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=00f5d4" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=00f5d4" alt="Node.js" />
+  <br/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=00f5d4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00f5d4" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Google_Cloud-0d1117?style=for-the-badge&logo=googlecloud&logoColor=00f5d4" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=00f5d4" alt="Docker" />
+  <img src="https://img.shields.io/badge/Neo4j-0d1117?style=for-the-badge&logo=neo4j&logoColor=00f5d4" alt="Neo4j" />
+  <img src="https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00f5d4" alt="Git" />
+</p>
 
 ---
 
@@ -101,23 +89,15 @@ I design and ship **AI-driven software** and **end-to-end production platforms**
 
 ### GitHub Analytics
 
-<div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=DarshanCat&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=00f5d4&text_color=c9d1d9" alt="DarshanCat GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarshanCat&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=DarshanCat&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5d4&fire=00f5d4&currStreakLabel=00f5d4" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DarshanCat&bg_color=0d1117&color=00f5d4&line=00f5d4&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
-
-</div>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DarshanCat&show_icons=true&theme=tokyonight&hide_border=false&border_color=1b3236&bg_color=0d1117&title_color=00f5d4&icon_color=00f5d4&text_color=c9d1d9" alt="DarshanCat GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarshanCat&layout=compact&theme=tokyonight&hide_border=false&border_color=1b3236&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9" alt="Top Languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=DarshanCat&theme=tokyonight&hide_border=false&border=1b3236&stroke=1b3236&background=0d1117&ring=00f5d4&fire=00f5d4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00f5d4&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
+</p>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3d3e,100:00f5d4&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer-wave.svg" width="100%" alt="Darshan BG Footer" />
 </div>

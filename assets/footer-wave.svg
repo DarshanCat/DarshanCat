@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="100%" height="90" fill="none">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080c12"/>
+      <stop offset="50%" stop-color="#0d1520"/>
+      <stop offset="100%" stop-color="#091318"/>
+    </linearGradient>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#0f3d3e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#7b61ff" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f5d4" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7b61ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="900" height="90" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect width="900" height="90" fill="url(#fBg)"/>
+    <path d="M0,42 C180,14 330,68 510,36 C690,4 790,52 900,28 L900,90 L0,90 Z" fill="url(#fWave1)"/>
+    <path d="M0,58 C220,82 400,32 620,60 C760,78 840,48 900,56 L900,90 L0,90 Z" fill="#0d1117" fill-opacity="0.55"/>
+    <rect x="180" y="0" width="540" height="1.5" fill="url(#fLine)"/>
+    <text x="450" y="54" text-anchor="middle" fill="#8b949e" font-family="Fira Code, Consolas, monospace" font-size="11.5" letter-spacing="0.8">SHIPPED IN 2026  •  PYTHON  •  TYPESCRIPT  •  FASTAPI  •  POSTGRESQL  •  GOOGLE CLOUD</text>
+    <rect x="0.75" y="0.75" width="898.5" height="88.5" rx="11.5" stroke="#1b3236" stroke-width="1.5"/>
+  </g>
+</svg>
